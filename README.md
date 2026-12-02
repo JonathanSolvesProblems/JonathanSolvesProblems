@@ -20,10 +20,10 @@ Details and selected work at [**jonathansolvesproblems.com**](https://jonathanso
 <!-- SHIPPING-LOG:START -->
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[oracle-bones](https://github.com/JonathanSolvesProblems/oracle-bones)** | Rebuild a program with no source code by questioning the original binary. A Kiro power, and Qui… | TypeScript |
+| **[otohome](https://github.com/JonathanSolvesProblems/otohome)** | The Epley at home, with the count tied to your head. A Lens for Snap Spectacles. | TypeScript |
 | **[foefall](https://github.com/JonathanSolvesProblems/foefall)** | Every monster shows where it will strike. Make them strike each other. A daily tactics puzzle f… | TypeScript |
+| **[oracle-bones](https://github.com/JonathanSolvesProblems/oracle-bones)** | Rebuild a program with no source code by questioning the original binary. A Kiro power, and Qui… | TypeScript |
 | **[keep-until](https://github.com/JonathanSolvesProblems/keep-until)** | Food bank sort-table app. Gemini Nano checks each photo on the laptop, the cloud reads the date… | TypeScript |
-| **[otohome](https://github.com/JonathanSolvesProblems/otohome)** | The Epley at home, with the count tied to your head. A Lens for Snap Spectacles. | Python |
 | **[quickened](https://github.com/JonathanSolvesProblems/quickened)** | Quickened: QUICK-2's method in a browser. An independent rebuild, not a FEMA product. Built pag… | JavaScript |
 | **[floodplain](https://github.com/JonathanSolvesProblems/floodplain)** | Runs the test suites of a package's dependents before and after a release, in forked Nebius San… | Python |
 <!-- SHIPPING-LOG:END -->
