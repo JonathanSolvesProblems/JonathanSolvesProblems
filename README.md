@@ -20,9 +20,9 @@ Details and selected work at [**jonathansolvesproblems.com**](https://jonathanso
 <!-- SHIPPING-LOG:START -->
 | Project | What it is | Stack |
 | --- | --- | --- |
+| **[otohome](https://github.com/JonathanSolvesProblems/otohome)** | The Epley at home, with the count tied to your head. A Lens for Snap Spectacles. | TypeScript |
 | **[foefall](https://github.com/JonathanSolvesProblems/foefall)** | Every monster shows where it will strike. Make them strike each other. A daily tactics puzzle f… | TypeScript |
 | **[floodplain](https://github.com/JonathanSolvesProblems/floodplain)** | Runs the test suites of a package's dependents before and after a release, in forked Nebius San… | Python |
-| **[otohome](https://github.com/JonathanSolvesProblems/otohome)** | The Epley at home, with the count tied to your head. A Lens for Snap Spectacles. | TypeScript |
 | **[watermark](https://github.com/JonathanSolvesProblems/watermark)** | When a Ring flood sensor finds water, Watermark makes a Ring camera record it and builds one ev… | Python |
 | **[oracle-bones](https://github.com/JonathanSolvesProblems/oracle-bones)** | Rebuild a program with no source code by questioning the original binary. A Kiro power, and Qui… | TypeScript |
 | **[quickened](https://github.com/JonathanSolvesProblems/quickened)** | Quickened: QUICK-2's method in a browser. An independent rebuild, not a FEMA product. Built pag… | JavaScript |
