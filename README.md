@@ -20,12 +20,12 @@ Details and selected work at [**jonathansolvesproblems.com**](https://jonathanso
 <!-- SHIPPING-LOG:START -->
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[twinform-docs](https://github.com/JonathanSolvesProblems/twinform-docs)** | Twinform (Forge app for Jira Service Management): user guide, privacy policy, terms of use, and… | HTML |
+| **[last-seen](https://github.com/JonathanSolvesProblems/last-seen)** | A drone that finds a person from one photo, asks a human before it follows, and keeps their pos… | Python |
 | **[foefall](https://github.com/JonathanSolvesProblems/foefall)** | Every monster shows where it will strike. Make them strike each other. A daily tactics puzzle f… | TypeScript |
-| **[otohome](https://github.com/JonathanSolvesProblems/otohome)** | The Epley at home, with the count tied to your head. A Lens for Snap Spectacles. | TypeScript |
 | **[floodplain](https://github.com/JonathanSolvesProblems/floodplain)** | Runs the test suites of a package's dependents before and after a release, in forked Nebius San… | Python |
+| **[twinform-docs](https://github.com/JonathanSolvesProblems/twinform-docs)** | Twinform (Forge app for Jira Service Management): user guide, privacy policy, terms of use, and… | HTML |
+| **[otohome](https://github.com/JonathanSolvesProblems/otohome)** | The Epley at home, with the count tied to your head. A Lens for Snap Spectacles. | TypeScript |
 | **[watermark](https://github.com/JonathanSolvesProblems/watermark)** | When a Ring flood sensor finds water, Watermark makes a Ring camera record it and builds one ev… | Python |
-| **[oracle-bones](https://github.com/JonathanSolvesProblems/oracle-bones)** | Rebuild a program with no source code by questioning the original binary. A Kiro power, and Qui… | TypeScript |
 <!-- SHIPPING-LOG:END -->
 
 <details>
