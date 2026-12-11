@@ -20,12 +20,12 @@ Details and selected work at [**jonathansolvesproblems.com**](https://jonathanso
 <!-- SHIPPING-LOG:START -->
 | Project | What it is | Stack |
 | --- | --- | --- |
+| **[setpiece](https://github.com/JonathanSolvesProblems/setpiece)** | Seated mixed reality previs for VFX shots: block the shot on your table with your hands and lea… | TypeScript |
+| **[twinform-docs](https://github.com/JonathanSolvesProblems/twinform-docs)** | Twinform (Forge app for Jira Service Management): user guide, privacy policy, terms of use, and… | HTML |
+| **[unskipped](https://github.com/JonathanSolvesProblems/unskipped)** | Your beta reader's face and pulse leave page flags in your manuscript. Presage SmartSpectra on… | JavaScript |
 | **[glasscreen](https://github.com/JonathanSolvesProblems/glasscreen)** | An AI game master whose screen is glass: every die links to the Sentry span that rolled it. | Python |
 | **[last-seen](https://github.com/JonathanSolvesProblems/last-seen)** | A drone that finds a person from one photo, asks a human before it follows, and keeps their pos… | Python |
 | **[foefall](https://github.com/JonathanSolvesProblems/foefall)** | Every monster shows where it will strike. Make them strike each other. A daily tactics puzzle f… | TypeScript |
-| **[floodplain](https://github.com/JonathanSolvesProblems/floodplain)** | Runs the test suites of a package's dependents before and after a release, in forked Nebius San… | Python |
-| **[twinform-docs](https://github.com/JonathanSolvesProblems/twinform-docs)** | Twinform (Forge app for Jira Service Management): user guide, privacy policy, terms of use, and… | HTML |
-| **[otohome](https://github.com/JonathanSolvesProblems/otohome)** | The Epley at home, with the count tied to your head. A Lens for Snap Spectacles. | TypeScript |
 <!-- SHIPPING-LOG:END -->
 
 <details>
