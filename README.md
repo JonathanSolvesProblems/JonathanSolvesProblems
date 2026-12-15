@@ -20,12 +20,12 @@ Details and selected work at [**jonathansolvesproblems.com**](https://jonathanso
 <!-- SHIPPING-LOG:START -->
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[twinform](https://github.com/JonathanSolvesProblems/twinform)** | Forge app that rebuilds ServiceNow catalog items as Jira Service Management request types and p… | JavaScript |
-| **[wristless](https://github.com/JonathanSolvesProblems/wristless)** | Think of a card. A webcam mentalist that finds it from your breath and heartbeat, read by Presa… | JavaScript |
-| **[glasscreen](https://github.com/JonathanSolvesProblems/glasscreen)** | An AI game master whose screen is glass: every die links to the Sentry span that rolled it. | Python |
+| **[already-owned](https://github.com/JonathanSolvesProblems/already-owned)** | Already Owned: a UGREEN AI NAS Skill that writes the insurer's contents list from photos taken… | Python |
 | **[twinform-docs](https://github.com/JonathanSolvesProblems/twinform-docs)** | Twinform (Forge app for Jira Service Management): user guide, privacy policy, terms of use, and… | HTML |
+| **[twinform](https://github.com/JonathanSolvesProblems/twinform)** | Forge app that rebuilds ServiceNow catalog items as Jira Service Management request types and p… | JavaScript |
+| **[glasscreen](https://github.com/JonathanSolvesProblems/glasscreen)** | An AI game master whose screen is glass: every die links to the Sentry span that rolled it. | Python |
+| **[wristless](https://github.com/JonathanSolvesProblems/wristless)** | Think of a card. A webcam mentalist that finds it from your breath and heartbeat, read by Presa… | JavaScript |
 | **[unspilt](https://github.com/JonathanSolvesProblems/unspilt)** | A prosthetic hand controller on QNX 8.0 that keeps its grip when its own software fails. Raspbe… | C |
-| **[floodplain](https://github.com/JonathanSolvesProblems/floodplain)** | Runs the test suites of a package's dependents before and after a release, in forked Nebius San… | Python |
 <!-- SHIPPING-LOG:END -->
 
 <details>
