@@ -22,10 +22,10 @@ Details and selected work at [**jonathansolvesproblems.com**](https://jonathanso
 | --- | --- | --- |
 | **[twinform](https://github.com/JonathanSolvesProblems/twinform)** | Forge app that rebuilds ServiceNow catalog items as Jira Service Management request types and p… | JavaScript |
 | **[twinform-docs](https://github.com/JonathanSolvesProblems/twinform-docs)** | Twinform (Forge app for Jira Service Management): user guide, privacy policy, terms of use, and… | HTML |
-| **[floodplain](https://github.com/JonathanSolvesProblems/floodplain)** | Runs the test suites of a package's dependents before and after a release, in forked Nebius San… | Python |
+| **[otohome](https://github.com/JonathanSolvesProblems/otohome)** | The Epley at home, with the count tied to your head. A Lens for Snap Spectacles. | TypeScript |
 | **[glasscreen](https://github.com/JonathanSolvesProblems/glasscreen)** | An AI game master whose screen is glass: every die links to the Sentry span that rolled it. | Python |
+| **[floodplain](https://github.com/JonathanSolvesProblems/floodplain)** | Runs the test suites of a package's dependents before and after a release, in forked Nebius San… | Python |
 | **[already-owned](https://github.com/JonathanSolvesProblems/already-owned)** | Already Owned: a UGREEN AI NAS Skill that writes the insurer's contents list from photos taken… | Python |
-| **[wristless](https://github.com/JonathanSolvesProblems/wristless)** | Think of a card. A webcam mentalist that finds it from your breath and heartbeat, read by Presa… | JavaScript |
 <!-- SHIPPING-LOG:END -->
 
 <details>
