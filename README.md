@@ -20,12 +20,12 @@ Details and selected work at [**jonathansolvesproblems.com**](https://jonathanso
 <!-- SHIPPING-LOG:START -->
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[already-owned](https://github.com/JonathanSolvesProblems/already-owned)** | Already Owned: a UGREEN AI NAS Skill that writes the insurer's contents list from photos taken… | Python |
-| **[unburnt](https://github.com/JonathanSolvesProblems/unburnt)** | An OpenClaw desk agent that opens a source's files inside an NVIDIA OpenShell sandbox with no n… | Python |
-| **[floodplain](https://github.com/JonathanSolvesProblems/floodplain)** | Runs the test suites of a package's dependents before and after a release, in forked Nebius San… | Python |
+| **[wristless](https://github.com/JonathanSolvesProblems/wristless)** | Think of a card. A webcam mentalist that finds it from your breath and heartbeat, read by Presa… | JavaScript |
+| **[twinform-docs](https://github.com/JonathanSolvesProblems/twinform-docs)** | Twinform (Forge app for Jira Service Management): user guide, privacy policy, terms of use, and… | JavaScript |
 | **[twinform](https://github.com/JonathanSolvesProblems/twinform)** | Forge app that rebuilds ServiceNow catalog items as Jira Service Management request types and p… | JavaScript |
-| **[twinform-docs](https://github.com/JonathanSolvesProblems/twinform-docs)** | Twinform (Forge app for Jira Service Management): user guide, privacy policy, terms of use, and… | HTML |
-| **[otohome](https://github.com/JonathanSolvesProblems/otohome)** | The Epley at home, with the count tied to your head. A Lens for Snap Spectacles. | TypeScript |
+| **[final-buzzer](https://github.com/JonathanSolvesProblems/final-buzzer)** | Every official paid at the final buzzer. A youth basketball tournament's money, run by an agent… | TypeScript |
+| **[unburnt](https://github.com/JonathanSolvesProblems/unburnt)** | An OpenClaw desk agent that opens a source's files inside an NVIDIA OpenShell sandbox with no n… | Python |
+| **[keep-until](https://github.com/JonathanSolvesProblems/keep-until)** | Food bank sort-table app. Gemini Nano checks each photo on the laptop, the cloud reads the date… | TypeScript |
 <!-- SHIPPING-LOG:END -->
 
 <details>
