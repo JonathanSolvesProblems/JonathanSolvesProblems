@@ -20,9 +20,9 @@ Details and selected work at [**jonathansolvesproblems.com**](https://jonathanso
 <!-- SHIPPING-LOG:START -->
 | Project | What it is | Stack |
 | --- | --- | --- |
+| **[wristless](https://github.com/JonathanSolvesProblems/wristless)** | Think of a card. A webcam mentalist that tries to find it from your pulse, breathing and skin,… | JavaScript |
 | **[floodplain](https://github.com/JonathanSolvesProblems/floodplain)** | Runs the test suites of a package's dependents before and after a release, in forked Nebius San… | Python |
 | **[whose-idea](https://github.com/JonathanSolvesProblems/whose-idea)** | Whose idea was that? Trace who asked for each goal in your AI agents' notes, and rewind to the… | Python |
-| **[wristless](https://github.com/JonathanSolvesProblems/wristless)** | Think of a card. A webcam mentalist that tries to find it from your pulse, breathing and skin,… | JavaScript |
 | **[unburnt](https://github.com/JonathanSolvesProblems/unburnt)** | An OpenClaw desk agent that opens a source's files inside an NVIDIA OpenShell sandbox with no n… | Python |
 | **[twinform](https://github.com/JonathanSolvesProblems/twinform)** | Forge app that rebuilds ServiceNow catalog items as Jira Service Management request types and c… | JavaScript |
 | **[twinform-docs](https://github.com/JonathanSolvesProblems/twinform-docs)** | Twinform (Forge app for Jira Service Management): user guide, privacy policy, terms of use, and… | JavaScript |
